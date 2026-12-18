@@ -27,6 +27,15 @@ I enjoy exploring new technologies, building practical projects, and learning by
 - Git & GitHub
 - VS Code
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-24090F?style=for-the-badge&logo=python&logoColor=E7B5BD"/>
+  <img src="https://img.shields.io/badge/Pandas-24090F?style=for-the-badge&logo=pandas&logoColor=E7B5BD"/>
+  <img src="https://img.shields.io/badge/NumPy-24090F?style=for-the-badge&logo=numpy&logoColor=E7B5BD"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-24090F?style=for-the-badge&logo=scikitlearn&logoColor=E7B5BD"/>
+  <img src="https://img.shields.io/badge/Flask-24090F?style=for-the-badge&logo=flask&logoColor=E7B5BD"/>
+  <img src="https://img.shields.io/badge/Git-24090F?style=for-the-badge&logo=git&logoColor=E7B5BD"/>
+</p>
+
 ### 🚀 Featured Projects
 
 **Smart Mirror**
@@ -46,6 +55,12 @@ I enjoy exploring new technologies, building practical projects, and learning by
   <img src="https://github-readme-stats.vercel.app/api?username=manshitachaudhary-pixel&show_icons=true&bg_color=24090F&title_color=E7B5BD&text_color=F5E6E8&icon_color=B86B7D&border_color=72263C&hide_border=false" width="48%"/>
 
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manshitachaudhary-pixel&layout=compact&bg_color=24090F&title_color=E7B5BD&text_color=F5E6E8&border_color=72263C&hide_border=false" width="48%"/>
+</p>
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=manshitachaudhary-pixel&bg_color=24090F&color=E7B5BD&line=B86B7D&point=F5E6E8&area=true&hide_border=true"/>
 </p>
 
 ### 🌱 Currently Learning
@@ -69,11 +84,4 @@ I enjoy exploring new technologies, building practical projects, and learning by
 
 *Learning, building, and improving one project at a time.* ✨
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-</p>
+
