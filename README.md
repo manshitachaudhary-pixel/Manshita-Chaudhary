@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="banner.jpg" width="100%" height="250" alt="Manshita's GitHub Banner">
+</p>
 # Hey, I'm Manshita! 👋
 
 ### Computer Science Undergraduate | Aspiring Data Scientist
@@ -35,6 +38,15 @@ I enjoy exploring new technologies, building practical projects, and learning by
 - A data-driven coding habit and productivity analytics dashboard.
 - Explores bug-density prediction using Machine Learning.
 - Built with Python, Flask, Pandas, and Scikit-learn.
+
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=manshitachaudhary-pixel&show_icons=true&bg_color=24090F&title_color=E7B5BD&text_color=F5E6E8&icon_color=B86B7D&border_color=72263C&hide_border=false" width="48%"/>
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=manshitachaudhary-pixel&layout=compact&bg_color=24090F&title_color=E7B5BD&text_color=F5E6E8&border_color=72263C&hide_border=false" width="48%"/>
+</p>
 
 ### 🌱 Currently Learning
 - HTML
