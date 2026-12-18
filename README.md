@@ -79,8 +79,9 @@ I enjoy exploring new technologies, building practical projects, and learning by
 - GitHub: [@manshitachaudhary-pixel](https://github.com/manshitachaudhary-pixel)
 - LinkedIn: Coming soon!
 
+
 ---
 
-*Learning, building, and improving one project at a time.* ✨
-
-
+<p align="center">
+  <i>Learning, building, and improving one project at a time.</i> ♡
+</p>
