@@ -40,11 +40,7 @@ I enjoy exploring new technologies, building practical projects, and learning by
 
 <p align="center">
   <a href="https://github.com/manshitachaudhary-pixel/Smart-Mirror">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR-USERNAME&repo=Smart-Mirror&bg_color=24090F&title_color=E7B5BD&text_color=F5E6E8&icon_color=B86B7D&border_color=72263C"/>
-  </a>
-
-  <a href="https://github.com/manshitachaudhary-pixel/DevMetrics">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR-USERNAME&repo=DevMetrics&bg_color=24090F&title_color=E7B5BD&text_color=F5E6E8&icon_color=B86B7D&border_color=72263C"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=manshitachaudhary-pixel&repo=Smart-Mirror&bg_color=24090F&title_color=E7B5BD&text_color=F5E6E8&icon_color=B86B7D&border_color=72263C"/>
   </a>
 </p>
 
