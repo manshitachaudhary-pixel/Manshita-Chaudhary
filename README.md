@@ -36,18 +36,17 @@ I enjoy exploring new technologies, building practical projects, and learning by
   <img src="https://img.shields.io/badge/Git-24090F?style=for-the-badge&logo=git&logoColor=E7B5BD"/>
 </p>
 
-### 🚀 Featured Projects
+## 🚀 Featured Projects
 
-**Smart Mirror**
-- A Python-based smart mirror dashboard.
-- Displays time, date, weather, and a to-do list.
-- Built with Python and Tkinter.
+<p align="center">
+  <a href="https://github.com/manshitachaudhary-pixel/Smart-Mirror">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR-USERNAME&repo=Smart-Mirror&bg_color=24090F&title_color=E7B5BD&text_color=F5E6E8&icon_color=B86B7D&border_color=72263C"/>
+  </a>
 
-**DevMetrics**
-- A data-driven coding habit and productivity analytics dashboard.
-- Explores bug-density prediction using Machine Learning.
-- Built with Python, Flask, Pandas, and Scikit-learn.
-
+  <a href="https://github.com/manshitachaudhary-pixel/DevMetrics">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR-USERNAME&repo=DevMetrics&bg_color=24090F&title_color=E7B5BD&text_color=F5E6E8&icon_color=B86B7D&border_color=72263C"/>
+  </a>
+</p>
 
 ## 📊 GitHub Statistics
 
